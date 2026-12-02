@@ -1,0 +1,11 @@
+{
+	"id": "vault-context-compressor",
+	"name": "Vault Context Compressor",
+	"version": "1.0.0",
+	"minAppVersion": "1.13.4",
+	"description": "Local token-budget and context-window compiler for Claude Code, Cursor, and Codex that scores linked notes, trims boilerplate, and exports Pro MCP presets.",
+	"author": "Michael Lip",
+	"authorUrl": "https://github.com/theluckystrike",
+	"fundingUrl": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=690565",
+	"isDesktopOnly": false
+}
